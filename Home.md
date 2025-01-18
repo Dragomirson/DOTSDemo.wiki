@@ -4,6 +4,8 @@ Here you can learn how to use the DOTS plugin. On the right you can switch betwe
 
 If you need more help, message me on [Discord](https://discord.gg/D6q26s88Mr): Discord
 
+---
+
 **Current Version:** 1.0
 
 **Last Update:** January 19, 2024
